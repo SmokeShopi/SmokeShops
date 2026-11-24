@@ -5,21 +5,18 @@
     "price": "14 000",
     "image": "image/wakasopro20k.jpeg",
     "flavors": [
-      { "name": "⚡❄️ VIMBULL ICE", "stock": true },
-      { "name": "🌿 FRESH MINT", "stock": true },
-      { "name": "🍓🫐 STRAWBERRY RASPBERRY", "stock": true },
       { "name": "🍒 DARK CHERRY", "stock": true },
-      { "name": "🫐🍓 TRIPLE BERRY", "stock": true },
-      { "name": "💙🌿 BLUE RASPBERRY MINT", "stock": true },
-      { "name": "🌸🍇 SAKURA GRAPE", "stock": true },
+      { "name": "⚡❄️ VIMBULL ICE", "stock": true },
       { "name": "🍓🥝 STRAWBERRY KIWI", "stock": true },
-      { "name": "🍓🍇 STRAWBERRY GRAPE", "stock": true },
-      { "name": "🍓🍉 STRAWBERRY WATERMELON", "stock": true },
       { "name": "🍉🍒 WATERMELON CHERRY", "stock": true },
-      { "name": "🍒🍇 CRANBERRY GRAPE", "stock": true },
-      { "name": "🫐🍒 BLUEBERRY CRANBERRY CHERRY", "stock": true },
+      { "name": "🍓🍇 STRAWBERRY GRAPE", "stock": true },
       { "name": "💙🖤 BLUE RAZZ BLACKBERRY", "stock": true },
-      { "name": "🥤 RASPBERRY DARK SPARKLE", "stock": true }
+      { "name": "🍒🍇 CRANBERRY GRAPE", "stock": true },
+      { "name": "💙🌿 BLUE RASPBERRY MINT", "stock": true },
+      { "name": "🫐🍓 TRIPLE BERRY", "stock": true },
+      { "name": "🍉❄️ WATERMELON CHILL", "stock": true },
+      { "name": "🫐🍒 BLUEBERRY CRANBERRY CHERRY", "stock": true },
+      { "name": "🍓🍉 STRAWBERRY WATERMELON", "stock": true }
     ]
   },
   {
@@ -28,16 +25,74 @@
     "price": "15 500",
     "image": "image/waka38k.png",
     "flavors": [
-      { "name": "🍏❄️ Кислое яблоко + лёд микс", "stock": true },
-      { "name": "🫐❄️ Черника + лёд микс", "stock": true },
-      { "name": "🍓🍉❄️ Клубника арбуз + лёд микс", "stock": true },
-      { "name": "🍇🍬❄️ Виноградная конфета + лёд микс", "stock": true },
-      { "name": "🖤🌿 Ежевика + мята микс", "stock": true },
-      { "name": "🍓🥝❄️ Клубника киви + лёд микс", "stock": true },
-      { "name": "🍇❄️ Виноград + лёд микс", "stock": true },
       { "name": "🍋🌿 Лимон лайм + ментол микс", "stock": true },
-      { "name": "🫐🍓❄️ Черника малина + лёд микс", "stock": true },
-      { "name": "🥤🍋 Кола + лимон микс", "stock": true }
+      { "name": "🍇❄️ Виноград + лёд микс", "stock": true },
+      { "name": "🍓🥝❄️ Клубника киви + лёд микс", "stock": true },
+      { "name": "🍓🍉❄️ Клубника арбуз + лёд микс", "stock": true },
+      { "name": "🥤 Кола", "stock": true },
+      { "name": "🍇🍬❄️ Виноградная конфета + лёд микс", "stock": true },
+      { "name": "🫐🍓 Черника малина", "stock": true },
+      { "name": "🫐❄️ Черника + лёд микс", "stock": true },
+      { "name": "🍏❄️ Кислое яблоко + лёд микс", "stock": true }
+    ]
+  },
+  {
+    "name": "WAKA 10000",
+    "specs": "5% | 10 000 тяг",
+    "price": "12 000",
+    "image": "image/waka10k.jpeg",
+    "flavors": [
+      { "name": "🍓🫐🍒 Клубника малина вишня", "stock": true },
+      { "name": "🍓🥝 Клубника киви", "stock": true },
+      { "name": "🖤❄️ Чёрная ледяная мята", "stock": true },
+      { "name": "⚡ Энергетик", "stock": true },
+      { "name": "🍓🍉 Клубника арбуз", "stock": true }
+    ]
+  },
+  {
+    "name": "WAKA 8000",
+    "specs": "5% | 8 000 тяг",
+    "price": "10 500",
+    "image": "image/IMG_6163.jpeg",
+    "flavors": [
+      { "name": "🫐🥤 Морс черная смородина ягоды", "stock": true },
+      { "name": "🌿 Свежая мята", "stock": true },
+      { "name": "🍒🍋 Вишня лимон", "stock": true },
+      { "name": "🍋🌿 Лимон лайм", "stock": true },
+      { "name": "🍒 Вишня", "stock": true },
+      { "name": "🫐🍓🍋 Черника малина лимон", "stock": true },
+      { "name": "🥤 Кола", "stock": true },
+      { "name": "🍉❄️ Арбуз со льдом", "stock": true },
+      { "name": "🫐🍓🍑 Черника малина персик", "stock": true },
+      { "name": "🍓🥝 Клубника киви", "stock": true },
+      { "name": "🫐 Черника", "stock": true },
+      { "name": "🍈 Дыня", "stock": true },
+      { "name": "🍓 Свежая клубника", "stock": true },
+      { "name": "🍓🍇 Клубника виноград", "stock": true }
+    ]
+  },
+  {
+    "name": "Elfbar 23000",
+    "specs": "5% | 23 000 тяг",
+    "price": "13 500",
+    "image": "image/IMG_6162.webp",
+    "flavors": [
+      { "name": "🍉❄️ Ледяной арбуз", "stock": true },
+      { "name": "🍍🍑🍋🌿 Ананас слива лайм мята", "stock": true },
+      { "name": "🍋🥤 Лайм лимонад", "stock": true },
+      { "name": "🍇❄️ Ледяной виноград", "stock": true },
+      { "name": "🍓❄️ Клубника лёд", "stock": true },
+      { "name": "🌿 Мята", "stock": true },
+      { "name": "🍊💥 Апельсиновый всплеск", "stock": true },
+      { "name": "🥝🍋❄️ Киви лайм лёд", "stock": true },
+      { "name": "🍍❄️ Кислый ананас лёд", "stock": true },
+      { "name": "🍋🍊❄️ Лайм грейпфрут лёд", "stock": true },
+      { "name": "🍑🥭🍉 Персик манго арбуз", "stock": true },
+      { "name": "🌊 Баха сплеш", "stock": true },
+      { "name": "🫐🍐 Черника груша", "stock": true },
+      { "name": "🍓🍌 Клубника банан", "stock": true },
+      { "name": "🍏❄️ Зелёное яблоко лёд", "stock": true },
+      { "name": "🥝🐉 Киви питайя", "stock": true }
     ]
   },
   {
@@ -60,84 +115,19 @@
     ]
   },
   {
-    "name": "WAKA 8000",
-    "specs": "5% | 8 000 тяг",
-    "price": "10 500",
-    "image": "image/IMG_6163.jpeg",
-    "flavors": [
-      { "name": "🫐 Черника", "stock": true },
-      { "name": "🍏 Кислое яблоко", "stock": true },
-      { "name": "🍒🍋 Вишня лимон", "stock": true },
-      { "name": "🍉❄️ Арбуз со льдом", "stock": true },
-      { "name": "🍓🥝 Клубника киви", "stock": true },
-      { "name": "🍓🍉 Клубника арбуз", "stock": true },
-      { "name": "🍓 Свежая клубника", "stock": true },
-      { "name": "🥭❄️ Манго со льдом", "stock": true },
-      { "name": "🍍❄️ Ананас со льдом", "stock": true },
-      { "name": "🫐🍓🍋 Черника малина лимон", "stock": true },
-      { "name": "🍋🌿 Лимон лайм", "stock": true },
-      { "name": "🫐🍒 Черника вишня", "stock": true },
-      { "name": "🌿 Свежая мята", "stock": true },
-      { "name": "🫐🍓🍑 Черника малина персик", "stock": true },
-      { "name": "🍈 Дыня", "stock": true },
-      { "name": "🥤 Кола", "stock": true },
-      { "name": "🍒 Вишня", "stock": true },
-      { "name": "🍓🍇 Клубника виноград", "stock": true },
-      { "name": "🫐🥤 Морс черная смородина ягоды", "stock": true }
-    ]
-  },
-  {
-    "name": "Elfbar 23000",
-    "specs": "5% | 23 000 тяг",
-    "price": "13 500",
-    "image": "image/IMG_6162.webp",
-    "flavors": [
-      { "name": "🫐🍓❄️ Тройные ягоды лёд", "stock": true },
-      { "name": "🍉❄️ Ледяной арбуз", "stock": true },
-      { "name": "🍍🍑🍋🌿 Ананас слива лайм мята", "stock": true },
-      { "name": "🌊 Баха сплеш", "stock": true },
-      { "name": "🍊💥 Апельсиновый всплеск", "stock": true },
-      { "name": "🍓🍌 Клубника банан", "stock": true },
-      { "name": "🥝🐉 Киви питайя", "stock": true },
-      { "name": "🖤❄️ Кислая ежевика лёд", "stock": true },
-      { "name": "🍋🍊❄️ Лайм грейпфрут лёд", "stock": true },
-      { "name": "🍇❄️ Ледяной виноград", "stock": true },
-      { "name": "🍏❄️ Зелёное яблоко лёд", "stock": true },
-      { "name": "🍑🥭🍉 Персик манго арбуз", "stock": true },
-      { "name": "🥝🍋❄️ Киви лайм лёд", "stock": true },
-      { "name": "🌿 Мята", "stock": true },
-      { "name": "🍓❄️ Клубника лёд", "stock": true },
-      { "name": "🫐🍐 Черника груша", "stock": true },
-      { "name": "🫐🍓❄️ Черника малина лёд", "stock": true },
-      { "name": "🍋🥤 Лайм лимонад", "stock": true },
-      { "name": "🍍❄️ Кислый ананас лёд", "stock": true },
-      { "name": "🌸🍇 Сакура виноград", "stock": true }
-    ]
-  },
-  {
-    "name": "VAPORESSO XROS Series 0.6 MESH POD",
-    "specs": "картридж | 2 мл | 3.0 COREX",
-    "price": "2 000",
-    "image": "image/xrosseriesmeshpod.jpeg",
-    "flavors": [
-      { "name": "💨 Картридж 0.6 Ом (1 шт)", "stock": true }
-    ]
-  },
-  {
     "name": "Kasta",
     "specs": "Снюс",
     "price": "4 000",
     "image": "image/kasta.jpg",
     "flavors": [
-      { "name": "🔥 ITACHI", "stock": true },
-      { "name": "🦊 NARUTO", "stock": true },
-      { "name": "👤 GUY", "stock": true },
-      { "name": "✨ DAZZLE", "stock": true },
       { "name": "⚡ MINATO", "stock": true },
+      { "name": "🦊 NARUTO", "stock": true },
+      { "name": "✨ DAZZLE", "stock": true },
       { "name": "👁️ KAKASHI", "stock": true },
-      { "name": "🍓 Тульский ром клубнично-малиновая конфета", "stock": true },
-      { "name": "🍒 Тамбовский тони вишня на коньяке", "stock": true }
+      { "name": "👤 GUY", "stock": true },
+      { "name": "🔥 ITACHI", "stock": true },
+      { "name": "🍒 Тамбовский тони вишня на коньяке", "stock": true },
+      { "name": "🍓 Тульский ром клубнично-малиновая конфета", "stock": true }
     ]
   }
 ]
-
