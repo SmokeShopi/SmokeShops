@@ -22,7 +22,7 @@
   {
     "name": "WAKA 38000",
     "specs": "5% | 38 000 тяг",
-    "price": "15 500",
+    "price": "14 500",
     "image": "image/waka38k.png",
     "flavors": [
       { "name": "🍋🌿 Лимон лайм + ментол микс", "stock": true },
@@ -128,6 +128,72 @@
       { "name": "🔥 ITACHI", "stock": true },
       { "name": "🍒 Тамбовский тони вишня на коньяке", "stock": true },
       { "name": "🍓 Тульский ром клубнично-малиновая конфета", "stock": true }
+    ]
+  },
+  {
+    "name": "Hungry Strong",
+    "specs": "20 мг | 30 мл",
+    "price": "5 000",
+    "image": "image/hungrystrong.jpeg",
+    "flavors": [
+      { "name": "🍇 CRAPE BUBBLEGUM", "stock": true },
+      { "name": "🍿 CARAMEL POPCORN", "stock": true },
+      { "name": "🥝🍐 KIWI PEAR", "stock": true },
+      { "name": "💗🍋 PINK LEMONADE", "stock": true }
+    ]
+  },
+  {
+    "name": "The Chillerz",
+    "specs": "Жидкость",
+    "price": "5 000",
+    "image": "image/thechillerz.jpeg",
+    "flavors": [
+      { "name": "🌾 FARMER", "stock": true },
+      { "name": "🌾💪 STRONG FARMER", "stock": true },
+      { "name": "🧺 BASKET", "stock": true },
+      { "name": "🎸 STRONG ROCK STAR", "stock": true }
+    ]
+  },
+  {
+    "name": "Hungry Salt",
+    "specs": "Salt",
+    "price": "5 000",
+    "image": "image/hungrysalt.jpeg",
+    "flavors": [
+      { "name": "☕ COFFEE TOFFEE", "stock": true }
+    ]
+  },
+  {
+    "name": "Angry Vape 2 Ultra",
+    "specs": "Жидкость",
+    "price": "5 000",
+    "image": "image/angryvape2ultra.jpeg",
+    "flavors": [
+      { "name": "🍇🥤 Виноградная газировка", "stock": true },
+      { "name": "🤢 Кислый ВОМБАТ БАТЯНЯ", "stock": true }
+    ]
+  },
+  {
+    "name": "Blaze",
+    "specs": "Жидкость",
+    "price": "5 000",
+    "image": "image/blaze.jpeg",
+    "flavors": [
+      { "name": "🫐🍇 RASPBERRY GRAPE BURST", "stock": true },
+      { "name": "🍋🍍 LIME PINEAPPLE BLEND", "stock": true }
+    ]
+  },
+  {
+    "name": "Salt Electrojam",
+    "specs": "Salt",
+    "price": "5 000",
+    "image": "image/saltelectrojam.jpeg",
+    "flavors": [
+      { "name": "🥋 WUSHU", "stock": true },
+      { "name": "🫐 B.CURRANT", "stock": true },
+      { "name": "🍒 LEE-CHEE", "stock": true },
+      { "name": "🫧🍉 BUBBLE GUM WATERMELON", "stock": true },
+      { "name": "🫧🍑🍐 BUBBLE GUM PEACH PEAR", "stock": true }
     ]
   }
 ]
