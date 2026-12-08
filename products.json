@@ -22,7 +22,7 @@
   {
     "name": "WAKA 38000",
     "specs": "5% | 38 000 тяг",
-    "price": "14 500",
+    "price": "13 500",
     "image": "image/waka38k.png",
     "flavors": [
       { "name": "🍋🌿 Лимон лайм + ментол микс", "stock": true },
