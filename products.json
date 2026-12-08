@@ -195,5 +195,40 @@
       { "name": "🫧🍉 BUBBLE GUM WATERMELON", "stock": true },
       { "name": "🫧🍑🍐 BUBBLE GUM PEACH PEAR", "stock": true }
     ]
+  },
+  {
+    "name": "LP1 Coil (Smok)",
+    "specs": "0.8 Ω | Испаритель",
+    "price": "2 500",
+    "image": "image/lp1coil.jpg",
+    "flavors": []
+  },
+  {
+    "name": "Novo 2 (Smok)",
+    "specs": "0.8 Ω MTL | Картридж",
+    "price": "2 500",
+    "image": "image/novo2.jpeg",
+    "flavors": []
+  },
+  {
+    "name": "Flexus Blok",
+    "specs": "Картридж",
+    "price": "2 500",
+    "image": "image/flexusblock.jpeg",
+    "flavors": []
+  },
+  {
+    "name": "Flexus Q",
+    "specs": "Картридж",
+    "price": "2 500",
+    "image": "image/flexusq.jpeg",
+    "flavors": []
+  },
+  {
+    "name": "Aspire Vilter",
+    "specs": "Картридж",
+    "price": "2 500",
+    "image": "image/aspirevilter.jpeg",
+    "flavors": []
   }
 ]
