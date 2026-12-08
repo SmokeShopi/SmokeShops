@@ -201,34 +201,44 @@
     "specs": "0.8 Ω | Испаритель",
     "price": "2 500",
     "image": "image/lp1coil.jpg",
-    "flavors": []
+    "flavors": [
+      { "name": "0.8 Ω", "stock": true }
+    ]
   },
   {
     "name": "Novo 2 (Smok)",
     "specs": "0.8 Ω MTL | Картридж",
     "price": "2 500",
     "image": "image/novo2.jpeg",
-    "flavors": []
+    "flavors": [
+      { "name": "0.8 Ω MTL", "stock": true }
+    ]
   },
   {
     "name": "Flexus Blok",
     "specs": "Картридж",
     "price": "2 500",
     "image": "image/flexusblock.jpeg",
-    "flavors": []
+    "flavors": [
+      { "name": "Картридж", "stock": true }
+    ]
   },
   {
     "name": "Flexus Q",
     "specs": "Картридж",
     "price": "2 500",
     "image": "image/flexusq.jpeg",
-    "flavors": []
+    "flavors": [
+      { "name": "Картридж", "stock": true }
+    ]
   },
   {
     "name": "Aspire Vilter",
     "specs": "Картридж",
     "price": "2 500",
     "image": "image/aspirevilter.jpeg",
-    "flavors": []
+    "flavors": [
+      { "name": "Картридж", "stock": true }
+    ]
   }
 ]
