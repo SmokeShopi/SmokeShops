@@ -131,69 +131,76 @@
     ]
   },
   {
-    "name": "Hungry Strong",
-    "specs": "20 мг | 30 мл",
-    "price": "5 000",
-    "image": "image/hungrystrong.jpeg",
-    "flavors": [
-      { "name": "🍇 CRAPE BUBBLEGUM", "stock": true },
-      { "name": "🍿 CARAMEL POPCORN", "stock": true },
-      { "name": "🥝🍐 KIWI PEAR", "stock": true },
-      { "name": "💗🍋 PINK LEMONADE", "stock": true }
-    ]
-  },
-  {
-    "name": "The Chillerz",
+    "name": "ELECTROJAM WUSHU",
     "specs": "Жидкость",
     "price": "5 000",
-    "image": "image/thechillerz.jpeg",
+    "image": "image/IMG_6359.png",
     "flavors": [
-      { "name": "🌾 FARMER", "stock": true },
-      { "name": "🌾💪 STRONG FARMER", "stock": true },
-      { "name": "🧺 BASKET", "stock": true },
-      { "name": "🎸 STRONG ROCK STAR", "stock": true }
+      { "name": "🥋 WUSHU", "stock": true }
     ]
   },
   {
-    "name": "Hungry Salt",
-    "specs": "Salt",
-    "price": "5 000",
-    "image": "image/hungrysalt.jpeg",
-    "flavors": [
-      { "name": "☕ COFFEE TOFFEE", "stock": true }
-    ]
-  },
-  {
-    "name": "Angry Vape 2 Ultra",
+    "name": "BubbleGum (ELECTROJAM)",
     "specs": "Жидкость",
     "price": "5 000",
-    "image": "image/angryvape2ultra.jpeg",
+    "image": "image/IMG_6360.png",
     "flavors": [
-      { "name": "🍇🥤 Виноградная газировка", "stock": true },
-      { "name": "🤢 Кислый ВОМБАТ БАТЯНЯ", "stock": true }
+      { "name": "🫧🍑🍐 Жвачка персик груша", "stock": true },
+      { "name": "🫧🍉 Жвачка арбуз", "stock": true }
     ]
   },
   {
-    "name": "Blaze",
+    "name": "BLAZE",
     "specs": "Жидкость",
     "price": "5 000",
-    "image": "image/blaze.jpeg",
+    "image": "image/IMG_6361.png",
     "flavors": [
       { "name": "🫐🍇 RASPBERRY GRAPE BURST", "stock": true },
       { "name": "🍋🍍 LIME PINEAPPLE BLEND", "stock": true }
     ]
   },
   {
-    "name": "Salt Electrojam",
-    "specs": "Salt",
+    "name": "The Chillerz",
+    "specs": "Жидкость",
     "price": "5 000",
-    "image": "image/saltelectrojam.jpeg",
+    "image": "image/IMG_6362.png",
     "flavors": [
-      { "name": "🥋 WUSHU", "stock": true },
-      { "name": "🫐 B.CURRANT", "stock": true },
-      { "name": "🍒 LEE-CHEE", "stock": true },
-      { "name": "🫧🍉 BUBBLE GUM WATERMELON", "stock": true },
-      { "name": "🫧🍑🍐 BUBBLE GUM PEACH PEAR", "stock": true }
+      { "name": "🍊🍒❄️ Грейпфрут, апельсин, клюква и кулер", "stock": true },
+      { "name": "🍍🥤❄️ Ананасовый лимонад с кулером", "stock": true },
+      { "name": "🍈🍏❄️ Гуава и яблоко с кулером", "stock": true }
+    ]
+  },
+  {
+    "name": "Hungry Strong",
+    "specs": "20 мг | 30 мл",
+    "price": "5 000",
+    "image": "image/IMG_6363.png",
+    "flavors": [
+      { "name": "🥝🍐 KIWI PEAR", "stock": true },
+      { "name": "💗🍋 PINK LEMONADE", "stock": true },
+      { "name": "🍿 CARAMEL POPCORN", "stock": true },
+      { "name": "🍇 CRAPE BUBBLEGUM", "stock": true }
+    ]
+  },
+  {
+    "name": "ANGRY VAPE",
+    "specs": "Жидкость",
+    "price": "5 000",
+    "image": "image/IMG_6364.png",
+    "flavors": [
+      { "name": "🦫 ВОМБАТ БАТЯНЯ", "stock": true },
+      { "name": "🍇🥤 Кислый Виноградная газировка", "stock": true }
+    ]
+  },
+  {
+    "name": "ELECTROJAM",
+    "specs": "Жидкость",
+    "price": "5 000",
+    "image": "image/IMG_6365.png",
+    "flavors": [
+      { "name": "🌸 LeeChee (Сладкий розовый фрукт)", "stock": true },
+      { "name": "🫐 B.CUR-RANT (Черная смородина)", "stock": true },
+      { "name": "🍍🥤❄️ Ананасовый лимонад с кулером", "stock": true }
     ]
   },
   {
