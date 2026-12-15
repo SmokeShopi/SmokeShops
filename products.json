@@ -1,3 +1,4 @@
+Вот полный обновлённый каталог в формате JSON. Вкусы для WAKA soPro 20000 и WAKA 38000 полностью обновлены в том же стиле (с эмодзи, заглавными буквами для 20k и без «С ароматом» для 38k), остальные позиции оставлены без изменений:
 [
   {
     "name": "WAKA soPro 20000",
@@ -5,18 +6,24 @@
     "price": "14 000",
     "image": "image/wakasopro20k.jpeg",
     "flavors": [
-      { "name": "🍒 DARK CHERRY", "stock": true },
-      { "name": "⚡❄️ VIMBULL ICE", "stock": true },
-      { "name": "🍓🥝 STRAWBERRY KIWI", "stock": true },
-      { "name": "🍉🍒 WATERMELON CHERRY", "stock": true },
-      { "name": "🍓🍇 STRAWBERRY GRAPE", "stock": true },
-      { "name": "💙🖤 BLUE RAZZ BLACKBERRY", "stock": true },
-      { "name": "🍒🍇 CRANBERRY GRAPE", "stock": true },
-      { "name": "💙🌿 BLUE RASPBERRY MINT", "stock": true },
-      { "name": "🫐🍓 TRIPLE BERRY", "stock": true },
-      { "name": "🍉❄️ WATERMELON CHILL", "stock": true },
       { "name": "🫐🍒 BLUEBERRY CRANBERRY CHERRY", "stock": true },
-      { "name": "🍓🍉 STRAWBERRY WATERMELON", "stock": true }
+      { "name": "🌸🍇 SAKURA GRAPE", "stock": true },
+      { "name": "💙🖤 BLUE RAZZ BLACKBERRY", "stock": true },
+      { "name": "🌿 FRESH MINT", "stock": true },
+      { "name": "🫐🍓 BLUEBERRY RASPBERRY", "stock": true },
+      { "name": "🍓🍇 STRAWBERRY GRAPE", "stock": true },
+      { "name": "🍓🍓 STRAWBERRY RASPBERRY", "stock": true },
+      { "name": "🍒🍇 CRANBERRY GRAPE", "stock": true },
+      { "name": "⚡❄️ VIMBULL ICE", "stock": true },
+      { "name": "💙🌿 BLUE RASPBERRY MINT", "stock": true },
+      { "name": "🍉🍒 WATERMELON CHERRY", "stock": true },
+      { "name": "🥝🍈 KIWI PASSION GUAVA", "stock": true },
+      { "name": "🍓🍉 STRAWBERRY WATERMELON", "stock": true },
+      { "name": "🍓🥝 STRAWBERRY KIWI", "stock": true },
+      { "name": "🍓🥤 RASPBERRY DARK SPARKLE", "stock": true },
+      { "name": "🍉❄️ WATERMELON CHILL", "stock": true },
+      { "name": "🍒 DARK CHERRY", "stock": true },
+      { "name": "🫐🍓 TRIPLE BERRY", "stock": true }
     ]
   },
   {
@@ -25,15 +32,27 @@
     "price": "13 000",
     "image": "image/waka38k.png",
     "flavors": [
-      { "name": "🍋🌿 Лимон лайм + ментол микс", "stock": true },
-      { "name": "🍇❄️ Виноград + лёд микс", "stock": true },
-      { "name": "🍓🥝❄️ Клубника киви + лёд микс", "stock": true },
+      { "name": "🍉🍋 Арбуз + лимон микс", "stock": true },
+      { "name": "🍈🍦 Медовая дыня + ваниль микс", "stock": true },
+      { "name": "🍍🍋 Ананас + лимон кислый микс", "stock": true },
+      { "name": "🫐🍓❄️ Черника малина + лёд микс", "stock": true },
       { "name": "🍓🍉❄️ Клубника арбуз + лёд микс", "stock": true },
-      { "name": "🥤 Кола", "stock": true },
-      { "name": "🍇🍬❄️ Виноградная конфета + лёд микс", "stock": true },
-      { "name": "🫐🍓 Черника малина", "stock": true },
+      { "name": "🥤🍋 Кола + лимон микс", "stock": true },
+      { "name": "🍓🥝❄️ Клубника киви + лёд микс", "stock": true },
+      { "name": "🍋🌿 Лимон лайм + ментол микс", "stock": true },
+      { "name": "🥤🍋 Кола + лимон кислый микс", "stock": true },
+      { "name": "🍊🍦 Апельсин + ваниль микс", "stock": true },
+      { "name": "🍑🍋 Персик + кислый микс", "stock": true },
+      { "name": "🫐🍊 Черника + апельсиновый кислый микс", "stock": true },
+      { "name": "🥭❄️ Манго + лёд микс", "stock": true },
+      { "name": "🍇🍊🍋 Виноград грейпфрут + лайм кислый микс", "stock": true },
+      { "name": "🖤🌿 Ежевика + мята микс", "stock": true },
+      { "name": "🍋🌿 Лимон лайм + мята микс", "stock": true },
+      { "name": "🍇❄️ Виноград + лёд микс", "stock": true },
       { "name": "🫐❄️ Черника + лёд микс", "stock": true },
-      { "name": "🍏❄️ Кислое яблоко + лёд микс", "stock": true }
+      { "name": "🫐🍓🍋 Черника малина + лимон кислый микс", "stock": true },
+      { "name": "🫐🍬 Микс ягоды + скитлс микс", "stock": true },
+      { "name": "🍒❄️ Вишня + лёд микс", "stock": true }
     ]
   },
   {
@@ -249,3 +268,4 @@
     ]
   }
 ]
+
