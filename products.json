@@ -60,11 +60,11 @@
     "price": "12 000",
     "image": "image/waka10k.jpeg",
     "flavors": [
-      { "name": "🍓🫐🍒 Клубника малина вишня", "stock": true },
-      { "name": "🍓🥝 Клубника киви", "stock": true },
-      { "name": "🖤❄️ Чёрная ледяная мята", "stock": true },
-      { "name": "⚡ Энергетик", "stock": true },
-      { "name": "🍓🍉 Клубника арбуз", "stock": true }
+      { "name": "🍓🫐🍒 Клубника малина вишня", "stock": false },
+      { "name": "🍓🥝 Клубника киви", "stock": false },
+      { "name": "🖤❄️ Чёрная ледяная мята", "stock": false },
+      { "name": "⚡ Энергетик", "stock": false },
+      { "name": "🍓🍉 Клубника арбуз", "stock": false }
     ]
   },
   {
